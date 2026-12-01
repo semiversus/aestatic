@@ -422,7 +422,6 @@ DEMO ([codeberg.org/semiversus/embedded_rust_demo](https://codeberg.org/semivers
 ---
 
 # Rewrite it in Rust
-* (engl. *rewrite it in Rust*) — wann lohnt sich das wirklich?
 * Sicherheitskritische Firmware: Speicherfehlerklassen verschwinden zur Compilezeit
 * Bestehende C/C++-Codebasis: schrittweise Migration mittels FFI (`cxx`, `bindgen`)
 * Nicht immer sinnvoll: schneller Prototyp, Team ohne Rust-Erfahrung
