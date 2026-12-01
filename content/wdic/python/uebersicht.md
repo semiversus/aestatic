@@ -8,9 +8,11 @@ parent: ../../unterricht.md
 1. [Kontrollstrukturen](kontrollstrukturen.html)
 1. [List Comprehension](listcomprehension.html)
 1. [Paketmanagement](paketmanagement.html)
+1. [Module und Importe](module.html)
 1. [Funktionen](funktionen.html)
 1. [Objektorientierte Programmierung](oop.html)
 1. [Fehlerbehandlung](fehlerbehandlung.html)
+1. [Dateien lesen und schreiben](dateien.html)
 
 [Wenn was nicht funktioniert...](problem.html)
 

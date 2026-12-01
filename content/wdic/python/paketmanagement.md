@@ -1,6 +1,6 @@
 title: Paketmanagement
 parent: uebersicht.md
-next: funktionen.md
+next: module.md
 
 # Pakete und Paketmanager
 Python bringt bereits eine umfangreiche Standardbibliothek mit. Für viele Aufgaben lohnt es sich aber, auf fertige Pakete (engl. *packages*) zurückzugreifen, die auf [PyPI](https://pypi.org), dem offiziellen Paketindex von Python, veröffentlicht werden - sei es zum Erstellen von Diagrammen, zum Abrufen von Webseiten oder für formatierte Ausgaben im Terminal.

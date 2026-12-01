@@ -1,5 +1,6 @@
 title: Fehlerbehandlung
 parent: uebersicht.md
+next: dateien.md
 
 # Exceptions
 Was passiert eigentlich, wenn etwas schiefgeht? Ein Beispiel:
