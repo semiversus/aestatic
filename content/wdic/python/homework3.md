@@ -3,6 +3,8 @@ parent: uebersicht.md
 
 Für alle Übungen sollte man sich das Verhalten bei Grenzfällen überlegen und entsprechende Fehlerausgaben implementieren. Jede Übung ergibt Punkte, aufgeteilt auf die eigentliche Übung und eine Erweiterung.
 
+Implementiere die Übungen lokal auf dem PC oder hier [online](https://semiversus.com/python.html)
+
 # Namen sortieren
 <span class="tag is-rounded is-info">1 + 2 Punkte</span>
 
@@ -21,6 +23,11 @@ Susanne Sonne
 ```
 
 Erweiterung: Die Sortierung soll nicht nach dem Vornamen sondern dem Nachnamen erfolgen. Dazu gehen wir davon aus, dass das letzte Wort der Nachname ist.
+
+Hinnweise: Nutze *key* Funktion ud `lambda` in [sorted](https://docs.python.org/3/howto/sorting.html)
+
+.. python::
+
 
 # Tabelle zeichnen
 <span class="tag is-rounded is-info">2 + 2 Punkte</span>
@@ -45,6 +52,8 @@ Erweiterung: In die Kästchen sollen abwechselnd die Zeichen X und O eingefügt 
 |O|X|O|X|O|
 +-+-+-+-+-+
 ```
+
+Hinweis: String lassen sich multiplizieren, z.B. `"+-" * 3` liefert `"+-+-+-"`
 
 # Hangman
 <span class="tag is-rounded is-info">3 + 1 Punkte</span>
