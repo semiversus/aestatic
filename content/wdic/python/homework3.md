@@ -24,7 +24,7 @@ Susanne Sonne
 
 Erweiterung: Die Sortierung soll nicht nach dem Vornamen sondern dem Nachnamen erfolgen. Dazu gehen wir davon aus, dass das letzte Wort der Nachname ist.
 
-Hinnweise: Nutze *key* Funktion ud `lambda` in [sorted](https://docs.python.org/3/howto/sorting.html)
+Hinnweise: Nutze *key* Funktion und `lambda` in [sorted](https://docs.python.org/3/howto/sorting.html)
 
 .. python::
 
