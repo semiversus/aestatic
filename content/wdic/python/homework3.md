@@ -55,6 +55,9 @@ Erweiterung: In die Kästchen sollen abwechselnd die Zeichen X und O eingefügt 
 
 Hinweis: String lassen sich multiplizieren, z.B. `"+-" * 3` liefert `"+-+-+-"`
 
+.. python::
+
+
 # Hangman
 <span class="tag is-rounded is-info">3 + 1 Punkte</span>
 
@@ -80,6 +83,9 @@ ROBOTIK – Richtig!
 
 Erweiterung: Bei der Eingabe und beim Wort sollen Groß- und Kleinschreibung ignoriert werden.
 
+.. python::
+
+
 # Kleinste Differenz
 <span class="tag is-rounded is-info">2 + 2 Punkte</span>
 
@@ -95,6 +101,9 @@ Die beiden Zahlen mit der kleinsten Differenz sind 7 und 8
 
 Erweiterung: Erlaube die Verarbeitung von Kommazahlen. Dabei soll der Nutzer `.` und `,` als Dezimaltrennzeichen verwenden können.
 
+.. python::
+
+
 # Häufigster Buchstabe
 <span class="tag is-rounded is-info">2 + 1 Punkte</span>
 
@@ -106,6 +115,9 @@ Der häufigste Buchstabe ist 's'
 ```
 
 Mögliche Erweiterung: Die Groß- und Kleinschreibung soll ignoriert werden. Es soll außerdem der zweit- und dritthäufigste Buchstabe angezeigt werden.
+
+.. python::
+
 
 # Geldausgabe
 <span class="tag is-rounded is-info">3 + 3 Punkte</span>
@@ -122,6 +134,9 @@ Betrag: 149
 
 Mögliche Erweiterung: Nutze Kommazahlen als Betrag und Erweitere die Ausgabe um Cent Münzen. Erweitere die Ausgabe um das Wort “Schein” und “Münze” (z.B. 1x100 Schein)
 
+.. python::
+
+
 # Zeitangabe
 <span class="tag is-rounded is-info">3 + 3 Punkte</span>
 
@@ -134,6 +149,9 @@ Anzahl an Sekunden: 94200
 
 Erweiterung: Statt der Kurzzeichen soll Stunden/Stunde usw. ausgeben werden. Bei Anzahl 0 soll der entsprechende Wert nicht ausgegeben werden. Die Ausgabe wird durch Beistriche getrennt und der letzte Wert mit ` und ` ausgegeben z.B. `1 Tag, 2 Stunden und 10 Minuten`.
 
+.. python::
+
+
 # Zahlen in Worte wandeln
 <span class="tag is-rounded is-info">3 + 3 Punkte</span>
 
@@ -145,3 +163,5 @@ siebenundvierzig
 ```
 
 Mögliche Erweiterung: Es sollen Zahlen bis kleiner Zehntausend umgewandelt werden
+
+.. python::
