@@ -18,6 +18,7 @@ Folgende Komponenten werden für die Baisausführung benötigt:
 * Taster: [Omron B3F-3150](https://www.mouser.at/datasheet/3/39/1/en_b3f.pdf), Footprint: `Button_Switch_THT:SW_SPST_Omron_B3F-315x_Angled`
 * Oszillator (optional): [Abracon ABLS-10.000MHZ-B2](https://www.mouser.at/datasheet/3/184/1/ABLS.pdf)
 * Display (optional): [OLED 128x64 Pixel](https://www.az-delivery.de/products/0-96zolldisplay)
+* Motor: [Getriebemotor mit Rad](motor.pdf)
 
 Teil 1 des Projekt konzentriert sich auf die Entwicklung der Hardware, Teil 2 auf die Implementierung der Firmware.
 
