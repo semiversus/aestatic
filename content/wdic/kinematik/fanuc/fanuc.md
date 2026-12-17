@@ -1,6 +1,15 @@
 title: Fanuc Roboterarm
 parent: ../../unterricht.md
 
+# Wichtigste Parameter
+
+* Nutzlast: 4kg
+* Achsen: 6
+* Wiederholbarkeit: ±0.01mm
+* Reichweite: 550mm
+
+![Fanuc](fanuc.avif)
+
 # Inbetriebnahme FANUC Demo
 
 Checklist vor der Inbetriebnahme:
