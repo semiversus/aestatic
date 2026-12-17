@@ -1,5 +1,5 @@
 title: Fanuc Roboterarm
-parent: ../../unterricht.md
+parent: ../../../unterricht.md
 
 # Wichtigste Parameter
 
