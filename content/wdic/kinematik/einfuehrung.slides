@@ -5,7 +5,7 @@ title: Robotik Einführung
 ---
 
 .. figure:: fanuc_industrieroboter.jpg
-    :title: Industrieroboter FANUC M-710iC
+    :title: FANUC M-710iC
     :scale: 30%
     :author: Biso
     :source: https://commons.wikimedia.org/wiki/File:Fanuc_robot.jpg
@@ -14,7 +14,7 @@ title: Robotik Einführung
 ---
 
 .. figure:: waymo_fahrzeug.jpg
-    :title: Waymo Jaguar I-Pace, autonom in San Francisco
+    :title: Waymo Jaguar I-Pace
     :scale: 40%
     :author: Dllu
     :source: https://commons.wikimedia.org/wiki/File:Waymo_Jaguar_I-Pace_in_San_Francisco_2023_dllu.jpg
@@ -32,7 +32,7 @@ title: Robotik Einführung
 ---
 
 .. figure:: logik_waschmaschine.jpg
-    :title: Waschmaschine Logik
+    :title: Waschmaschine
     :scale: 50%
     :author: Plaretyagain
     :source: https://commons.wikimedia.org/wiki/File:Logik_washing_machine.jpg
@@ -64,3 +64,81 @@ title: Robotik Einführung
     :author: Acabashi
     :source: https://commons.wikimedia.org/wiki/File:Blackview_A60_Smartphone_Android_mobile_phone_and_folio_case.jpg
     :license: CC BY-SA 4.0
+
+---
+
+# Definition 1
+
+> Industrieroboter sind universell einsetzbare Bewegungsautomaten mit mehreren Achsen, deren Bewegungen hinsichtlich
+> Bewegungsfolge und Wegen bzw. Winkeln frei (d. h. ohne mechanischen bzw. menschlichen Eingriff) programmierbar und
+> gegebenenfalls sensorgeführt sind. Sie sind mit Greifern, Werkzeugen oder anderen Fertigungsmitteln ausrüstbar und
+> können Handhabungs- und/oder Fertigungsaufgaben ausführen.
+
+*VDI Rictlinie 2860*
+
+---
+
+# Definition 2
+
+> Ein Roboter ist ein programmierbares Mehrzweck-Handhabungsgerät für das Bewegen von Material, Werkstücken,
+> Werkzeugen oder Spezialgeräten. Der frei programmierbare Bewegungsablauf macht ihn für verschiedenste Aufgaben einsetzbar.
+
+*Robotic Industries Association*
+
+---
+
+# Grundbegriffe
+
+---
+
+## Segment
+* Einzelne Körper
+* Einfachster Fall: Starrkörper
+
+---
+
+## Gelenk
+
+* Drehung/Verschiebung
+
+.. figure:: gelenk.png
+    :title: Typische Roboter-Gelenke
+    :scale: 50%
+    :author: Spong, Hutchinson, Vidyasagar
+    :source: https://stevengong.co/attachments/Pasted-image-20211112090327.png
+    :license: © Spong, Hutchinson, Vidyasagar (Wiley)
+
+---
+
+## Aktoren
+* DC Motor
+* Schrittmotor
+* Bürstenlose Motoren
+* Linearmotoren
+* Hubmagnete
+* Piezoantriebe
+
+.. notes::
+    * DC Motor: https://www.youtube.com/watch?v=CWulQ1ZSE3c
+    * Stepper: https://www.youtube.com/watch?v=eAJBzeg7PgQ
+    * BLDC: https://www.youtube.com/watch?v=VaWGJVHiJC8&t=17s
+    * Linear: https://www.youtube.com/watch?v=stc_mAbYoZw
+    * Piezo: https://www.youtube.com/watch?v=i-Dm-5EfSAk
+
+---
+
+# Freiheitsgrad
+* System ist durch Beschreibung der Zahlenwerte für jeden Freiheitsgrad eindeutig bestimmt
+* Eindeutigkeit geht verloren, sobald ein Freiheitsgrad weggelassen wird
+* Ein Freiheitsgrad kann verändert werden, ohne dass ein anderer Freiheitsgrad davon beeinflusst wird
+
+.. figure:: freiheitsgrad.png
+    :title: Robotertypen nach Hauptachsen und Arbeitsraum (Kap. 58-1, Abb. 1)
+    :scale: 40%
+    :author: Schappler, Ortmaier
+    :source: https://link.springer.com/chapter/10.1007/978-3-662-62424-1_58-1
+    :license: © Springer Vieweg
+
+---
+
+# Endeffektor
